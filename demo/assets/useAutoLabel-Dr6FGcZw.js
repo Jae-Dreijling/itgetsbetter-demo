@@ -1,0 +1,1 @@
+import{w as e}from"./date-4WdtGUZs.js";import{c as t}from"./storyWorlds-BbxZLkU_.js";import{r as n}from"./useWeightEntries-C-1mPzYD.js";function r(){let{trend:r}=n(),{profile:i}=t();return t=>t.auto&&!t.done_at?e(t.auto,r,i?.starting_weight_kg):null}export{r as t};

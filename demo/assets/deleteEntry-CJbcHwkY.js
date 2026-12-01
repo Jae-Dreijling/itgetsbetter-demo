@@ -1,0 +1,1 @@
+import{r as e}from"./date-4WdtGUZs.js";async function t(t,n){if(t===`taskCompletion`){await e.tasks.update(n,{is_completed:!1,completed_at:null});return}t===`mealEntries`&&await e.mealPlanItems.filter(e=>e.meal_entry_id===n).modify({meal_entry_id:null}),await e.table(t).delete(n)}export{t};

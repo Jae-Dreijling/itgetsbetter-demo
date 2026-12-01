@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BKdFs_dU.js","./dist-Ch3h3qbo.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-kNaey6uv.js";import{a as t}from"./dist-Ch3h3qbo.js";import{t as n}from"./synapse-D5y-aojA.js";var r=t(`Geolocation`,{web:()=>e(()=>import(`./web-BKdFs_dU.js`).then(e=>new e.GeolocationWeb),__vite__mapDeps([0,1]),import.meta.url)});n();export{r as Geolocation};
